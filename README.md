@@ -1,8 +1,8 @@
-# Водоканал Ростов-на-Дону для Home Assistant
+# Водоканал Ростов-на-Дону (Ростовводоканал) для Home Assistant
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
 
-Интеграция для Home Assistant, позволяющая получать данные из личного кабинета [Водоканал Ростов-на-Дону](https://lkfl.vodokanalrnd.ru).
+Интеграция для Home Assistant (HACS), позволяющая получать данные и передавать показания счётчиков воды в личном кабинете **АО «Ростовводоканал»** (`vodokanalrnd.ru` / [lkfl.vodokanalrnd.ru](https://lkfl.vodokanalrnd.ru)).
 
 ## Возможности
 
